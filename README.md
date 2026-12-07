@@ -26,9 +26,7 @@
 
 
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/22D3EE/heeraOp" width="90%" alt="GitHub contribution graph" />
-</p>
+
 
 <p align="center">
   <i>Building consistently. Learning continuously.</i>
