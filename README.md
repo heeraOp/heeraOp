@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  Computer Science Engineering Student | Developer | Open Source Enthusiast
+  Computer Science Engineering Student | Open Source Enthusiast
 </p>
 
 ---
 
-### About Me
+### About Me 
 
 - Exploring software engineering, cybersecurity, and AI.
 - Building full-stack applications and practical developer tools.
