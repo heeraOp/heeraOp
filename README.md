@@ -29,5 +29,5 @@
 
 
 <p align="center">
-  <i>Building consistently. Learning continuously.</i>
+  <i>Building consistently. Learning continuously 🙂.</i>
 </p>
